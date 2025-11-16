@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+</head>
+<body>
+
+<h1>Library Management System – All Operations</h1>
+<hr>
+
+
+<h2>Add Book</h2>
+<form action="addBook" method="post">
+    Name: <input type="text" name="name" required><br><br>
+    Author: <input type="text" name="author" required><br><br>
+    Category: <input type="text" name="category" required><br><br>
+    Price: <input type="number" name="price" step="0.01" required><br><br>
+    Quantity: <input type="number" name="qty" required><br><br>
+    <input type="submit" value="Add Book">
+</form>
+
+<hr>
+
+
+<h2>Update Book</h2>
+<form action="updateBook" method="post">
+    Book ID: <input type="number" name="id" required><br><br>
+    New Name: <input type="text" name="name"><br><br>
+    New Author: <input type="text" name="author"><br><br>
+    New Category: <input type="text" name="category"><br><br>
+    New Price: <input type="number" name="price" step="0.01"><br><br>
+    New Quantity: <input type="number" name="qty"><br><br>
+    <input type="submit" value="Update Book">
+</form>
+
+<hr>
+
+
+<h2>Delete Book</h2>
+<form action="deleteBook" method="get">
+    Book ID: <input type="number" name="id" required><br><br>
+    <input type="submit" value="Delete Book">
+</form>
+
+<hr>
+
+
+<h2>Search Book</h2>
+
+
+<form action="searchBook" method="get">
+    <h3>Search By Name</h3>
+    Name: <input type="text" name="name">
+    <input type="submit" value="Search">
+</form>
+<br>
+
+
+<form action="searchBook" method="get">
+    <h3>Search By Author</h3>
+    Author: <input type="text" name="author">
+    <input type="submit" value="Search">
+</form>
+<br>
+
+<!-- Search By Category -->
+<form action="searchBook" method="get">
+    <h3>Search By Category</h3>
+    Category: <input type="text" name="category">
+    <input type="submit" value="Search">
+</form>
+
+<hr>
+
+
+<h2>List All Books</h2>
+<a href="listBooks">Click here to view all books</a>
+
+<hr>
+
+</body>
+</html>
